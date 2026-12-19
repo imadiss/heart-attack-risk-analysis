@@ -1,0 +1,9 @@
+*.csv
+/Notebook.ipynb
+/HTML.html
+/PDF.pdf
+/figure.png
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.env
