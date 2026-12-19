@@ -32,6 +32,4 @@ The script regenerates the overview above. Run the notebook cells in order to ex
 
 ## Data provenance
 
-Maghdid and Rashid (2022) published [An Extensive Dataset for the Heart Disease Classification System](https://doi.org/10.17632/65gxgy2nmg.2) on Mendeley Data. It describes 1,319 observations with nine fields. The project file also includes `Risk_Level` and `Recommendation`.
-
-A [public eleven-column variant](https://github.com/Thiru-git1/Heart-Attack-Risk-Assessment-Dataset/blob/main/Heart_Attack_Risk_Levels_Dataset.csv) uses the same filename but different gender and result codes. The exact origin and license of the project variant remain unverified. Substituting either reference may change the results.
+The data come from **Kaggle**. The [notebook](analysis.ipynb) uses `Heart_Attack_Risk_Levels_Dataset.csv`, which contains 1,319 observations and 11 variables, including `Result`, `Risk_Level` and `Recommendation`. The specific Kaggle listing and its license remain unverified.

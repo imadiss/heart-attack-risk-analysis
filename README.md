@@ -45,6 +45,4 @@ Cette analyse descriptive a une vocation pédagogique. Elle ne permet pas de pos
 
 ## Origine des données
 
-Maghdid et Rashid (2022) décrivent [un jeu de données de 1 319 observations sur Mendeley Data](https://doi.org/10.17632/65gxgy2nmg.2). Ses neuf variables correspondent aux mesures et au résultat étudiés ici. La version du projet contient aussi `Risk_Level` et `Recommendation`.
-
-Une [version publique à onze colonnes](https://github.com/Thiru-git1/Heart-Attack-Risk-Assessment-Dataset/blob/main/Heart_Attack_Risk_Levels_Dataset.csv) porte le même nom de fichier, mais le codage du sexe et des résultats diffère. L’origine exacte et la licence de la variante utilisée ici restent à confirmer. Les références ci-dessus ne garantissent donc pas une reproduction à l’identique.
+Les données proviennent de **Kaggle**. Le fichier utilisé dans le [notebook](analysis.ipynb), `Heart_Attack_Risk_Levels_Dataset.csv`, contient 1 319 observations et 11 variables, dont `Result`, `Risk_Level` et `Recommendation`. Le lien vers la fiche Kaggle et la licence de cette version restent à confirmer.
