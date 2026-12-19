@@ -1,8 +1,14 @@
 # Analyse exploratoire du risque de crise cardiaque
 
+[English version](README.en.md) · [Notebook](analysis.ipynb) · [Code des graphiques](overview.py)
+
 Comment les mesures cliniques varient-elles selon le niveau de risque attribué à chaque observation ? Le [notebook Python](analysis.ipynb) explore cette question sur **1 319 observations et 11 variables** avec pandas, SciPy, Matplotlib et Plotly.
 
 ## Répartition des données brutes
+
+![Résultats par niveau de risque et proportion de cas classés à risque élevé par tranche d’âge](risk-overview.png)
+
+Parmi les 1 306 observations dont l’âge est renseigné, la part classée à risque élevé passe de **38,8 % chez les moins de 40 ans** (59 sur 152) à **77,1 % chez les 70 ans et plus** (182 sur 236). Le graphique par âge exclut les 13 observations sans âge renseigné. Le tableau ci-dessous les inclut.
 
 | Niveau de risque | Résultat positif | Résultat négatif | Total |
 |---|---:|---:|---:|
@@ -22,16 +28,23 @@ Ce tableau regroupe les codes `+` et `positive`, ainsi que `-` et `negative`. Le
 
 ## Exécution locale
 
-Le fichier `Heart_Attack_Risk_Levels_Dataset.csv` est exclu du dépôt. Si tu disposes d’une copie autorisée, place-la à côté de `analysis.ipynb`. La source et la licence du fichier restent à documenter.
+Le fichier `Heart_Attack_Risk_Levels_Dataset.csv` est exclu du dépôt. Si tu disposes d’une copie autorisée de la version utilisée pour ce projet, place-la à côté de `analysis.ipynb`.
 
 Avec Python 3.11, depuis la racine du dépôt sous PowerShell, exécute les commandes suivantes.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe overview.py
 .\.venv\Scripts\python.exe -m jupyterlab analysis.ipynb
 ```
 
 Dans JupyterLab, exécute toutes les cellules dans l’ordre pour afficher les graphiques. Avant de publier des modifications, efface les sorties des cellules pour éviter de partager des lignes du CSV.
 
 Cette analyse descriptive a une vocation pédagogique. Elle ne permet pas de poser un diagnostic individuel.
+
+## Origine des données
+
+Maghdid et Rashid (2022) décrivent [un jeu de données de 1 319 observations sur Mendeley Data](https://doi.org/10.17632/65gxgy2nmg.2). Ses neuf variables correspondent aux mesures et au résultat étudiés ici. La version du projet contient aussi `Risk_Level` et `Recommendation`.
+
+Une [version publique à onze colonnes](https://github.com/Thiru-git1/Heart-Attack-Risk-Assessment-Dataset/blob/main/Heart_Attack_Risk_Levels_Dataset.csv) porte le même nom de fichier, mais le codage du sexe et des résultats diffère. L’origine exacte et la licence de la variante utilisée ici restent à confirmer. Les références ci-dessus ne garantissent donc pas une reproduction à l’identique.
