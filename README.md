@@ -45,4 +45,6 @@ Cette analyse descriptive a une vocation pédagogique. Elle ne permet pas de pos
 
 ## Origine des données
 
-Les données proviennent de **Kaggle**. Le fichier utilisé dans le [notebook](analysis.ipynb), `Heart_Attack_Risk_Levels_Dataset.csv`, contient 1 319 observations et 11 variables, dont `Result`, `Risk_Level` et `Recommendation`. Le lien vers la fiche Kaggle et la licence de cette version restent à confirmer.
+Les données proviennent de **Kaggle**. Deux notebooks publics, ceux de [Kifayat Ullah](https://www.kaggle.com/code/kifayatullahe/eda-ml-modeling-100) et de [Jerome Obafemi](https://www.kaggle.com/code/jeromeobafemi/heart-attack-risk-dataset-analysis), chargent `heart-attack-risk-assessment-dataset/Heart_Attack_Risk_Levels_Dataset.csv` et affichent les mêmes dimensions que le fichier du projet (1 319 lignes et 11 colonnes).
+
+Kaggle affiche leur source comme privée. Le fichier du projet comporte 13 âges manquants et plusieurs libellés pour le sexe, tandis que le premier notebook présente des âges complets et un codage numérique du sexe. Ces références documentent donc une version apparentée. L’auteur du jeu de données et sa licence restent à confirmer.
