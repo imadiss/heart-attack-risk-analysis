@@ -8,17 +8,29 @@ Cette étude examine les relations entre les mesures cliniques, les résultats e
 
 ## Résultats principaux
 
+### Âge et niveaux de risque
+
+| Distribution des âges | Répartition des niveaux de risque |
+|:---:|:---:|
+| ![Histogramme des âges après nettoyage](age.png) | ![Diagramme circulaire des niveaux de risque](risk-levels.png) |
+
+La classe d’âge la plus représentée se situe autour de 60 ans. Dans l’ensemble de l’échantillon, **61,6 %** des observations relèvent du niveau de risque élevé, **20,8 %** du niveau faible et **17,6 %** du niveau modéré.
+
 ### Corrélations entre les variables cliniques
 
-![Matrice de corrélation des sept variables numériques](correlation.png)
+| Matrice de corrélation | Pressions artérielles systolique et diastolique |
+|:---:|:---:|
+| ![Corrélations entre les sept variables numériques](correlation.png) | ![Nuage de points des deux mesures de pression artérielle](blood-pressure.png) |
 
-La corrélation linéaire la plus forte de la matrice relie les pressions artérielles systolique et diastolique (**r = 0,59**). La corrélation entre l’âge et la troponine est plus faible (**r = 0,19**).
+La corrélation linéaire la plus forte de la matrice relie les pressions artérielles systolique et diastolique (**r = 0,59**). Le nuage de points montre la dispersion des mesures autour de cette tendance.
 
-### Distribution de l’âge
+### Fréquence cardiaque et troponine
 
-![Histogramme des âges après nettoyage des données](age.png)
+| Fréquence cardiaque par niveau de risque et par sexe | Troponine selon le résultat |
+|:---:|:---:|
+| ![Distribution de la fréquence cardiaque par groupe](heart-rate.png) | ![Distribution de la troponine selon le résultat positif ou négatif](troponin.png) |
 
-L’histogramme représente la distribution des âges après nettoyage des données. La classe la plus représentée se situe autour de 60 ans.
+Les médianes de fréquence cardiaque sont proches dans les trois catégories de risque. La médiane de la troponine est plus élevée dans le groupe des résultats positifs, avec un chevauchement des deux distributions.
 
 ## Méthodologie
 

@@ -8,17 +8,29 @@ This study examines how clinical measurements and recorded outcomes relate to as
 
 ## Key findings
 
+### Age and risk levels
+
+| Age distribution | Risk levels |
+|:---:|:---:|
+| ![Age histogram after data cleaning](age.png) | ![Proportion of observations in each risk category](risk-levels.png) |
+
+The most frequent age interval is around 60 years. Across the sample, **61.6%** of observations fall in the high-risk category, **20.8%** in the low-risk category and **17.6%** in the moderate-risk category.
+
 ### Correlations between clinical variables
 
-![Correlation matrix for the seven numerical variables](correlation.png)
+| Correlation matrix | Systolic and diastolic blood pressure |
+|:---:|:---:|
+| ![Correlations between the seven numerical variables](correlation.png) | ![Scatter plot of systolic and diastolic blood pressure](blood-pressure.png) |
 
-Systolic and diastolic blood pressure show the strongest linear correlation in the matrix (**r = 0.59**). The correlation between age and troponin is weaker (**r = 0.19**).
+Systolic and diastolic blood pressure show the strongest linear correlation in the matrix (**r = 0.59**). The scatter plot shows how individual measurements vary around this trend.
 
-### Age distribution
+### Heart rate and troponin
 
-![Histogram of age after data cleaning](age.png)
+| Heart rate by risk level and sex | Troponin by result |
+|:---:|:---:|
+| ![Heart rate distributions across groups](heart-rate.png) | ![Troponin distributions for positive and negative results](troponin.png) |
 
-The histogram shows the age distribution after data cleaning. The most frequent age interval is around 60 years.
+Median heart rates are similar across the three risk categories. The positive group has a higher median troponin level, although the two distributions overlap.
 
 ## Methods
 
