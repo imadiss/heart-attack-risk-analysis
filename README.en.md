@@ -30,8 +30,4 @@ python -m venv .venv
 
 The script regenerates the overview above. Run the notebook cells in order to explore the interactive charts. Clear outputs before committing to avoid publishing individual records.
 
-## Data provenance
-
-The data come from **Kaggle**. Public notebooks by [Kifayat Ullah](https://www.kaggle.com/code/kifayatullahe/eda-ml-modeling-100) and [Jerome Obafemi](https://www.kaggle.com/code/jeromeobafemi/heart-attack-risk-dataset-analysis) load `heart-attack-risk-assessment-dataset/Heart_Attack_Risk_Levels_Dataset.csv` and report the same dimensions as the project file (1,319 rows and 11 columns).
-
-Kaggle marks their input dataset as private. The project file has 13 missing ages and multiple text labels for gender, while the first notebook reports complete ages and numeric gender codes. These references document a related version. The dataset author and license remain unverified.
+**Data source**: Kaggle

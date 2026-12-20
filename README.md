@@ -43,8 +43,4 @@ Dans JupyterLab, exécute toutes les cellules dans l’ordre pour afficher les g
 
 Cette analyse descriptive a une vocation pédagogique. Elle ne permet pas de poser un diagnostic individuel.
 
-## Origine des données
-
-Les données proviennent de **Kaggle**. Deux notebooks publics, ceux de [Kifayat Ullah](https://www.kaggle.com/code/kifayatullahe/eda-ml-modeling-100) et de [Jerome Obafemi](https://www.kaggle.com/code/jeromeobafemi/heart-attack-risk-dataset-analysis), chargent `heart-attack-risk-assessment-dataset/Heart_Attack_Risk_Levels_Dataset.csv` et affichent les mêmes dimensions que le fichier du projet (1 319 lignes et 11 colonnes).
-
-Kaggle affiche leur source comme privée. Le fichier du projet comporte 13 âges manquants et plusieurs libellés pour le sexe, tandis que le premier notebook présente des âges complets et un codage numérique du sexe. Ces références documentent donc une version apparentée. L’auteur du jeu de données et sa licence restent à confirmer.
+**Source des données** : Kaggle
